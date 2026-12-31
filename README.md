@@ -1,0 +1,14 @@
+# CCNA Academy
+
+An independent bilingual CCNA 200-301 v1.1 learning platform. The initial release establishes the responsive learning dashboard and curriculum shell. The next build phase adds lesson playback, subnetting tools, flashcards, assessments, mastery gates, and persistent learner progress.
+
+## Stack
+- Next.js App Router
+- React
+- Responsive custom CSS
+
+## Run locally
+```bash
+npm install
+npm run dev
+```

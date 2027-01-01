@@ -18,3 +18,4 @@ npm run dev
 - [سجل تدقيق فيديوهات جيريمي والفصول الزمنية وحالة التحقق](docs/JEREMY_VIDEO_CHAPTER_AUDIT_AR.md)
 - [مراجعة المختبرات والمواد الإضافية وفصولها وتحليلها](docs/LAB_CHAPTERS_AND_ANALYSIS_AR.md)
 - [معيار التحليل العميق لمفاهيم وأمثلة كل فيديو](docs/VIDEO_CONCEPT_ANALYSIS_STANDARD_AR.md)
+- [تحليل المفاهيم والأمثلة — الدفعة الأولى Day 1–15](docs/VIDEO_CONCEPT_ANALYSIS_BATCH_01_AR.md)

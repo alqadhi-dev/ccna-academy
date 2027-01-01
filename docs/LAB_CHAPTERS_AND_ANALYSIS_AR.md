@@ -157,10 +157,16 @@
 - **التحليل:** يربط Loopback Interfaces بإعلان الشبكات في OSPF، ثم يتحقق من الجيران والمسارات وانتشار Default Route.
 
 ### Day 27 — Configuring OSPF (Part 2) Lab
-- 00:00 تفعيل OSPF مباشرة على الواجهات
-- 06:24 Reference Bandwidth وDefault Route
-- 12:09 فحص رسالة OSPF Hello
-- 14:31 معاينة OSPF troubleshooting في NetSim
+- **الفيديو الأصلي:** https://www.youtube.com/watch?v=UEyQW-EcnY8
+- **الفصول كما تظهر في وصف الفيديو الأصلي:**
+  - 00:00 Introduction
+  - 01:24 Step 3
+  - 06:25 Step 4
+  - 08:21 Step 5
+  - 09:11 Step 6
+  - 12:10 Step 7
+  - 14:38 Boson NetSim
+- **التقسيم الدلالي في Companion (مصدر ثانوي):** 00:00 تفعيل OSPF مباشرة على الواجهات؛ 06:24 Reference Bandwidth وDefault Route؛ 12:09 فحص رسالة OSPF Hello؛ 14:31 معاينة OSPF troubleshooting في NetSim.
 - **التحليل:** يربط إعداد OSPF على الواجهة بحساب الكلفة ومتطلبات تكوين adjacency. فحص Hello يوضح المعلومات التي يحتاجها الجاران.
 
 ### Day 28 — Configuring OSPF (Part 3) Lab
@@ -450,14 +456,15 @@
 
 ### Day 38 — DNS Lab
 - YouTube: https://www.youtube.com/watch?v=7D_FapNrRUM
-- المدة الظاهرة في فهرس المقطع: 17:31.
-- الفصول:
-  - 00:00 Lab overview
-  - 01:56 Default route and PC DNS settings
-  - 03:57 R1 name server and host table
-  - 05:32 Simulation Mode: DNS, ARP and ICMP
-  - 07:52 NetSim DNS lab preview
-  - 16:13 Wrap-up
+- المدة في فهرس TeraCourses/Companion: 17:31؛ وصف الدورة الرسمية يعرض 7:17، ولذلك نحفظ المدتين كمصدرين منفصلين إلى حين مقارنة واجهة الدورة.
+- **الفصول كما تظهر في وصف فيديو Jeremy:**
+  - 00:00 Introduction
+  - 01:55 Step 1
+  - 02:57 Step 2
+  - 03:56 Step 3
+  - 05:31 Step 4
+  - 08:00 Boson NetSim
+- **التقسيم الدلالي في Companion (مصدر ثانوي):** إعداد Default Route وDNS على PC؛ إعداد R1 name server وhost table؛ Simulation Mode لملاحظة DNS وARP وICMP؛ معاينة NetSim. لا نعتمد توقيت 16:13 كفصل أصلي منشور من Jeremy.
 - التحليل:
   - يبدأ المختبر بإثبات وجود اتصال IP ومسار افتراضي، ثم يضبط DNS على جهاز العميل ويهيئ إعدادات الاسم على الراوتر.
   - يتتبع Simulation Mode تفاعل DNS مع ARP وICMP؛ وهذا مهم حتى لا يظن الطالب أن نجاح DNS منفصل عن عمل الشبكة الأساسية.
@@ -742,7 +749,7 @@
 - **تحليل المثال:** لدى Enterprise A شبكتان LAN؛ R1 وR2 متصلان مباشرة عبر Fiber، ولكل منهما اتصالان إلى مزودي خدمة. الهدف جعل Floating Static Routes مسارات احتياطية تسمح بالوصول من R1 إلى R2 عبر ISP A إذا فشل المسار المباشر.
 - **المفاهيم التي يثبتها المثال:** فحص RIB أولاً، تحديد المسار الأساسي، اختيار Administrative Distance أعلى للمسار الاحتياطي، ثم اختبار فشل الرابط وملاحظة انتقال المسار إلى البديل.
 - **تنبيه مهم:** وصف المختبر يتحدث عن static routes احتياطية لمسارات تعلمتها بروتوكولات ديناميكية، ويحتوي السيناريو أيضاً على default route. ينبغي عدم اختزال المثال إلى “اكتب AD أعلى” فقط؛ المطلوب تفسير أي route يتنافس مع أي route وكيف يتغير RIB عند الفشل.
-- **مصدر التوقيت:** فهرس TeraCourses/Filmot (ثانوي)، وليس وصف YouTube المعروض في نتائج هذا التدقيق. يبقى مستوى الثقة أقل من الفصول المستخرجة مباشرة من وصف YouTube.
+- **مصدر التوقيت:** فهرس it-sharks/TeraCourses (ثانوي)، وليس وصف YouTube الأصلي المعروض هنا. يبقى مستوى الثقة أقل من الفصول المستخرجة مباشرة من وصف YouTube. تم التحقق من رابط الفيديو ووصف سيناريو المختبر عبر نسخة Filmot المتزامنة؛ وعند إتاحة الوصف الأصلي تُستبدل هذه العلامات بالفصول الأصلية.
 
 ### Day 29 Lab — Configuring HSRP
 - **الفيديو الأصلي:** https://www.youtube.com/watch?v=uho5Z2nFhb8

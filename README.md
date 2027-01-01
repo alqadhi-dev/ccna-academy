@@ -30,3 +30,6 @@ npm run dev
 - [تحليل تطبيقي Day 16–18 — مختبرات VLANs](docs/DEEP_DIVE_DAYS16_18_VLAN_LABS_AR.md)
 - [تحليل تطبيقي Day 19 — مختبر DTP وVTP](docs/DEEP_DIVE_DAY19_DTP_VTP_LAB_AR.md)
 - [تحليل تطبيقي Day 20–22 — مختبرات STP وRSTP](docs/DEEP_DIVE_DAYS20_22_STP_RSTP_LABS_AR.md)
+- [تحليل تطبيقي Day 30–35 — مختبرات Wireshark وIPv6 وACL](docs/DEEP_DIVE_DAYS30_35_TCP_IPV6_ACL_LABS_AR.md)
+- [تحليل تطبيقي Day 36–45 — مختبرات خدمات الشبكة وNAT](docs/DEEP_DIVE_DAYS36_45_NETWORK_SERVICES_NAT_LABS_AR.md)
+- [تحليل تطبيقي Day 25–27 — مختبرات EIGRP وOSPF](docs/DEEP_DIVE_DAYS25_27_EIGRP_OSPF_LABS_AR.md)

@@ -1026,6 +1026,9 @@ R1 يعمل DHCP Server؛ تفعّل DHCP Snooping على SW1 وSW2 ثم تظه�
 
 ## مصادر الفصول والتحليل
 
+- Day 59 Part 2 AI & Machine Learning — https://www.youtube.com/watch?v=Fn_kAv35W5A
+- Day 63 Part 2 Terraform — https://www.youtube.com/watch?v=VAwUaffejWU
+
 - Day 36 CDP/LLDP: https://ccna-study-guide.vercel.app/course/jitl/72
 - Day 37 NTP: https://ccna-study-guide.vercel.app/course/jitl/74
 - Day 38 DNS: https://ccna-study-guide.vercel.app/course/jitl/76

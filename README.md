@@ -12,3 +12,6 @@ An independent bilingual CCNA 200-301 v1.1 learning platform. The initial releas
 npm install
 npm run dev
 ```
+
+## Course source map
+- [الخريطة المرجعية الكاملة لتسلسل دورة Jeremy's IT Lab (63 يوماً + Mega Lab)](docs/JEREMY_CCNA_COURSE_SEQUENCE_AR.md)

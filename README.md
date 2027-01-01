@@ -20,3 +20,4 @@ npm run dev
 - [معيار التحليل العميق لمفاهيم وأمثلة كل فيديو](docs/VIDEO_CONCEPT_ANALYSIS_STANDARD_AR.md)
 - [تحليل المفاهيم والأمثلة — الدفعة الأولى Day 1–15](docs/VIDEO_CONCEPT_ANALYSIS_BATCH_01_AR.md)
 - [تحليل المفاهيم والأمثلة — الدفعة الثانية Day 16–35](docs/VIDEO_CONCEPT_ANALYSIS_BATCH_02_AR.md)
+- [تحليل المفاهيم والأمثلة — الدفعة الثالثة Day 36–63](docs/VIDEO_CONCEPT_ANALYSIS_BATCH_03_AR.md)

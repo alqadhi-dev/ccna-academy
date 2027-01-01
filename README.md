@@ -33,3 +33,4 @@ npm run dev
 - [تحليل تطبيقي Day 30–35 — مختبرات Wireshark وIPv6 وACL](docs/DEEP_DIVE_DAYS30_35_TCP_IPV6_ACL_LABS_AR.md)
 - [تحليل تطبيقي Day 36–45 — مختبرات خدمات الشبكة وNAT](docs/DEEP_DIVE_DAYS36_45_NETWORK_SERVICES_NAT_LABS_AR.md)
 - [تحليل تطبيقي Day 25–27 — مختبرات EIGRP وOSPF](docs/DEEP_DIVE_DAYS25_27_EIGRP_OSPF_LABS_AR.md)
+- [تحليل تطبيقي Day 46–58 — QoS والأمن والتصميم والسحابة واللاسلكي](docs/DEEP_DIVE_DAYS46_58_QOS_SECURITY_DESIGN_CLOUD_WIRELESS_LABS_AR.md)

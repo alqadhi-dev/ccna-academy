@@ -16,3 +16,5 @@ npm run dev
 ## Course source map
 - [الخريطة المرجعية الكاملة لتسلسل دورة Jeremy's IT Lab (63 يوماً + Mega Lab)](docs/JEREMY_CCNA_COURSE_SEQUENCE_AR.md)
 - [سجل تدقيق فيديوهات جيريمي والفصول الزمنية وحالة التحقق](docs/JEREMY_VIDEO_CHAPTER_AUDIT_AR.md)
+- [مراجعة المختبرات والمواد الإضافية وفصولها وتحليلها](docs/LAB_CHAPTERS_AND_ANALYSIS_AR.md)
+- [معيار التحليل العميق لمفاهيم وأمثلة كل فيديو](docs/VIDEO_CONCEPT_ANALYSIS_STANDARD_AR.md)

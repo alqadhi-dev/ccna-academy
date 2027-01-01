@@ -23,3 +23,5 @@ npm run dev
 - [تحليل المفاهيم والأمثلة — الدفعة الثالثة Day 36–63](docs/VIDEO_CONCEPT_ANALYSIS_BATCH_03_AR.md)
 - [تدقيق Mega Lab والمواد الإضافية v1.1 بالتوقيت والتحليل](docs/MEGA_LAB_AND_EXTRAS_AUDIT_AR.md)
 - [الجرد الرسمي لجميع مختبرات Jeremy (51 عنصراً) مع حالة فصول كل فيديو](docs/OFFICIAL_LAB_VIDEO_INVENTORY_AR.md)
+- [تحليل معمق Day 49 — Port Security](docs/DEEP_DIVE_DAY49_PORT_SECURITY_AR.md)
+- [تحليل معمق Day 50–51 — DHCP Snooping وDAI](docs/DEEP_DIVE_DAYS50_51_DHCP_SNOOPING_DAI_AR.md)

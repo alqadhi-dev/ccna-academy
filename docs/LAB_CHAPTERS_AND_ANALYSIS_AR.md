@@ -440,3 +440,244 @@
 - Day 52 Lab: https://www.youtube.com/watch?v=BgIEhyoETgU
 - Day 54 Lab: https://www.youtube.com/watch?v=swqADfQk2jM
 - Day 58 Lab: https://www.youtube.com/watch?v=Il8ev78fcqw
+
+
+---
+
+## 7. استكمال المختبرات والمواد الإضافية ذات الفصول الزمنية المثبتة
+
+هذه الإضافة تسد بعض الفجوات المذكورة في النسخة السابقة، وتصحح إدراجات كانت بلا معرّف فيديو. جميع الفصول أدناه مستخرجة من فهرس Companion المتزامن، ويجب الاحتفاظ بوسم المصدر الثانوي عند تخزينها إلى أن تطابق نسخة YouTube الرسمية وصفها.
+
+### Day 38 — DNS Lab
+- YouTube: https://www.youtube.com/watch?v=7D_FapNrRUM
+- المدة الظاهرة في فهرس المقطع: 17:31.
+- الفصول:
+  - 00:00 Lab overview
+  - 01:56 Default route and PC DNS settings
+  - 03:57 R1 name server and host table
+  - 05:32 Simulation Mode: DNS, ARP and ICMP
+  - 07:52 NetSim DNS lab preview
+  - 16:13 Wrap-up
+- التحليل:
+  - يبدأ المختبر بإثبات وجود اتصال IP ومسار افتراضي، ثم يضبط DNS على جهاز العميل ويهيئ إعدادات الاسم على الراوتر.
+  - يتتبع Simulation Mode تفاعل DNS مع ARP وICMP؛ وهذا مهم حتى لا يظن الطالب أن نجاح DNS منفصل عن عمل الشبكة الأساسية.
+  - توجد ملاحظة تنفيذية مهمة في هذا السياق: دعم Packet Tracer للأمر ip dns server محدود في بيئة المختبر، ولذلك لا ينبغي تعميم سلوك محاكاة الراوتر على IOS كامل أو خادم DNS إنتاجي.
+  - معيار الإتقان: التمييز بين DNS server setting لدى العميل، وip name-server بوصفه إعداد DNS client على IOS، وip host بوصفه إدخالاً محلياً في جدول الأسماء.
+
+### Day 44 — Static NAT Lab
+- YouTube: https://www.youtube.com/watch?v=vir6n_NVZFw
+- المدة الظاهرة في فهرس المقطع: 14:12.
+- الفصول:
+  - 00:00 Topology and baseline ping
+  - 01:25 Configure Static NAT on R1
+  - 02:45 Verify and clear translations
+  - 05:52 NetSim bonus practice
+- التحليل:
+  - يبدأ المختبر باختبار اتصال أساسي قبل NAT، ثم يضع تعييناً ثابتاً واحداً إلى واحد بين Inside Local وInside Global.
+  - يستخدم المثال شبكة خارجية بعناوين عامة تجريبية ضمن بيئة المختبر، ويعلّم الطالب تحديد واجهة inside وواجهة outside قبل إضافة الترجمة.
+  - يشرح التحقق من جدول NAT، مع ملاحظة أن التعيين الثابت قد يظل ظاهراً في جدول الترجمة حتى بعد مسح الترجمات الديناميكية.
+  - معيار الإتقان: تفسير inside local مقابل inside global، وفهم أن Static NAT تعيين دائم واحد إلى واحد ولا يحقق توفيراً في عدد العناوين العامة.
+
+### Day 53 — GRE Tunnels Lab (تصحيح معرّف الفيديو)
+- YouTube: https://www.youtube.com/watch?v=_MMuU5viinM
+- المدة الظاهرة في الفهرس: 22:04.
+- الفصول:
+  - 00:00 Creating the GRE tunnel interfaces
+  - 03:42 Routing to the tunnel destination and GRE encapsulation
+  - 07:17 Running OSPF over the GRE tunnel
+  - 10:13 Boson NetSim lab
+- التحليل:
+  - ينشئ R1 وR2 واجهتي Tunnel منطقيتين، لكن الحزم تظل تعبر فعلياً شبكة مزود الخدمة؛ النفق لا يلغي المسار الفيزيائي.
+  - قبل أن يمر OSPF داخل النفق، يجب أن يكون الوصول إلى Tunnel Destination متاحاً عبر الشبكة الأساسية Underlay.
+  - GRE يضيف تغليفاً للحزم لتمرير أنواع حركة عبر النفق، لكنه لا يوفر التشفير بذاته؛ لا يجوز وصفه بأنه VPN مشفر دون IPsec أو آلية حماية أخرى.
+  - معيار الإتقان: الفصل بين Underlay reachability وOverlay tunnel، وتفسير سبب الحاجة إلى route إلى الطرف البعيد قبل تشغيل بروتوكول التوجيه فوق النفق.
+
+## 8. مواد STP Toolkit الإضافية — كل مقطع مستقل
+
+### Day 21 Part 1 — PortFast
+- YouTube: https://www.youtube.com/watch?v=zqzppl4LOwk
+- المدة الفعلية للفيديو في الفهرس: 17:34.
+- الفصول:
+  - 00:00 Introducing the STP toolkit
+  - 01:12 The problem PortFast solves
+  - 04:02 Configuring PortFast on access ports
+  - 09:11 PortFast on trunk ports
+  - 11:06 PortFast edge vs network and summary
+- التحليل:
+  - PortFast يسرّع انتقال منفذ طرفي إلى Forwarding بتجاوز Listening وLearning، لكنه لا يعطّل STP.
+  - الاستخدام المعتاد يكون لمنافذ الأجهزة الطرفية؛ توصيل Switch آخر بمنفذ Edge قد يغيّر المخاطر.
+  - يجب أن يوضح المرجع الفرق بين PortFast على access port وبين الإعداد على trunk port، ودور تصنيف edge/network.
+  - معيار الإتقان: شرح لماذا لا يعني PortFast إيقاف STP، ومتى يتوجب حماية المنفذ من BPDU.
+
+### Day 21 Part 2 — BPDU Guard & BPDU Filter
+- YouTube: https://www.youtube.com/watch?v=jfC_AeJnuhY
+- المدة الظاهرة في الفهرس: 24 دقيقة.
+- الفصول:
+  - 00:00 Introduction and PortFast recap
+  - 02:14 The rogue switch problem
+  - 05:56 BPDU Guard operation and configuration
+  - 09:00 Err-disabled ports and errdisable recovery
+  - 13:56 BPDU Filter
+  - 17:26 Recommendations and combining Guard with Filter
+  - 18:52 Summary and outro
+- التحليل:
+  - BPDU Guard يحمي منفذ PortFast من استقبال BPDU غير متوقع عبر وضع المنفذ في حالة err-disabled بحسب الإعداد.
+  - BPDU Filter يغيّر إرسال/استقبال BPDUs، ولذلك يتطلب فهماً حذراً؛ إساءة استخدامه قد تضعف حماية STP بدلاً من تقويتها.
+  - يشرح المثال الفرق بين اكتشاف BPDU وإيقاف المنفذ وبين منع تبادل BPDU، كما يربط err-disable recovery بإدارة عودة المنفذ.
+  - معيار الإتقان: عدم الخلط بين Guard وFilter، ومعرفة أن خيار Filter ليس بديلاً تلقائياً أكثر أماناً من Guard.
+
+### Day 21 Part 3 — Root Guard
+- YouTube: https://www.youtube.com/watch?v=2XE_PgkvSic
+- المدة الظاهرة في الفهرس: نحو 20 دقيقة.
+- الفصول:
+  - 00:00 Introduction to Root Guard
+  - 01:18 Why root bridge placement matters
+  - 05:10 Superior BPDUs from a customer network
+  - 07:47 How Root Guard works and recovers
+  - 12:00 Root Guard in the CLI and placement
+  - 14:37 Summary and outro
+- التحليل:
+  - يحمي موضع Root Bridge المقصود من أن تستولي عليه مبدلات في نطاق لا يفترض أن يحدد جذر الشبكة.
+  - المثال يتناول حدود الثقة بين شبكة مزود خدمة وشبكة عميل، حيث لا يرغب الطرف الأول أن يفرض الطرف الثاني Root Bridge.
+  - معيار الإتقان: التمييز بين Root Guard الذي يمنع منفذاً من قبول Superior BPDU وبين BPDU Guard الذي يتعامل مع استقبال BPDU على منفذ طرفي.
+
+### Day 21 Part 4 — Loop Guard
+- YouTube: https://www.youtube.com/watch?v=uJ5_Klha0ig
+- المدة الظاهرة في الفهرس: نحو 19 دقيقة.
+- الفصول:
+  - 00:00 Introduction to Loop Guard
+  - 01:02 Unidirectional links
+  - 04:25 How a unidirectional link causes a loop
+  - 07:11 Loop Guard operation and configuration
+  - 11:15 Loop Guard vs Root Guard
+  - 13:50 Summary and outro
+- التحليل:
+  - يبدأ السيناريو باحتمال وجود وصلة أحادية الاتجاه؛ يستمر أحد الطرفين في استقبال الحركة بينما لا تصل BPDUs بالاتجاه العكسي.
+  - Loop Guard يمنع منفذاً كان يتوقع BPDUs من الانتقال بشكل خاطئ إلى Forwarding عند توقف استقبالها.
+  - المقارنة مع Root Guard أساسية: Root Guard يتعامل مع Superior BPDUs، أما Loop Guard فيتعامل مع توقف استقبال BPDUs على منفذ يتوقعها.
+  - معيار الإتقان: وصف الحالة التي يعالجها كل من Root Guard وLoop Guard دون تبادل أدوارهما.
+
+## 9. مواد إضافية في Cloud وAutomation
+
+### Day 54 Part 2 — Containers
+- YouTube: https://www.youtube.com/watch?v=K731pAS22Aw
+- المدة الظاهرة في الفهرس: 13:33.
+- الفصول:
+  - 00:00 Virtual machines review
+  - 04:39 Containers, orchestrators and microservices
+  - 06:51 VMs vs containers
+  - 09:38 Review quiz
+- التحليل:
+  - يبدأ بمراجعة VM وHypervisor ثم يوضح أن Container يضم التطبيق واعتمادياته، ويعمل فوق Container Engine ونظام تشغيل مضيف مشترك بدلاً من تشغيل Guest OS كامل لكل container.
+  - يشرح دور Orchestrator في نشر وإدارة وتوسيع أعداد كبيرة من Containers، ثم يربط ذلك ببنية Microservices.
+  - معيار الإتقان: مقارنة VM وContainer من حيث طبقة نظام التشغيل والعزل والموارد، وشرح متى تصبح orchestration ضرورية.
+
+### Day 54 Part 3 — VRF
+- YouTube: https://www.youtube.com/watch?v=Ge4644KUvh4
+- المدة: 18:03.
+- الفصول:
+  - 00:00 What VRF does
+  - 03:51 VRF-lite and service provider use
+  - 05:21 Configuring VRF-lite
+  - 09:16 VRF routing tables and pings
+  - 13:22 Review quiz
+- التحليل:
+  - VRF يقسم Router واحداً إلى سياقات توجيه متعددة، لكل منها Routing Table مستقلة؛ التشبيه المناسب هو VLANs للمبدلات.
+  - المثال يوضح عزل عملاء مختلفين لدى مزود خدمة حتى عندما يستخدمون نطاقات IP متداخلة.
+  - Jeremy يوضح أن تكوين VRF ليس موضوعاً مباشراً مطلوباً في CCNA، وأن Packet Tracer لا يدعم هذا التدريب؛ يجب وضعه كإثراء مفاهيمي لا بوابة إتقان أساسية للامتحان.
+  - معيار الإتقان: شرح سبب عدم تداخل جداول التوجيه، وسبب عدم قدرة حزمة من VRF على الخروج من واجهة تابعة لـ VRF أخرى دون VRF leaking.
+
+### Day 61 Part 2 — REST API Authentication
+- YouTube: https://www.youtube.com/watch?v=bmqr_xpt6sc
+- المدة: 29:15.
+- الفصول:
+  - 00:00 Why REST APIs need authentication
+  - 03:58 Four authentication methods overview
+  - 05:34 Basic authentication
+  - 09:59 Bearer authentication
+  - 13:10 API key authentication
+  - 16:03 OAuth 2.0
+  - 21:00 Summary and review quiz
+- التحليل:
+  - يبدأ بسبب حماية موارد API، ثم يقارن Basic وBearer وAPI Key وOAuth 2.0.
+  - يجب التمييز بين Authentication (من أنت؟) وAuthorization (ما الذي يسمح لك فعله؟)، وعدم اعتبار وجود API Key وحده دليلاً كافياً على أن الاتصال مشفر أو أن الصلاحيات مضبوطة.
+  - معيار الإتقان: التعرف على طريقة المصادقة من وصف الطلب، وشرح أن الأسرار والرموز لا ينبغي وضعها في الشيفرات العامة أو مشاركتها.
+
+### Day 63 Part 1 — Ansible, Puppet & Chef
+- YouTube: https://www.youtube.com/watch?v=Kog9gHTjALI
+- المدة الظاهرة في الفهرس: 22:07.
+- الفصول:
+  - 00:00 Configuration drift
+  - 04:13 Configuration provisioning, templates and variables
+  - 06:04 What configuration management tools do
+  - 07:55 Ansible
+  - 10:51 Puppet
+  - 13:02 Chef and comparison
+  - 15:28 Review quiz
+- التحليل:
+  - يبدأ بمشكلة Configuration Drift ثم يشرح كيف تجعل أدوات Configuration Management الإعدادات متسقة عبر أعداد كبيرة من الأجهزة.
+  - يوضح أن Ansible agentless ويستخدم SSH ونموذج push وPlaybooks بصيغة YAML، بينما Puppet وChef يرتبطان عادةً بنموذج pull وبمكونات agent/client-server وفق المقارنة المعروضة في الدرس.
+  - معيار الإتقان: تمييز خصائص الأدوات الثلاث (agent/agentless، push/pull، اللغات والملفات) وعدم اعتبارها أدوات متطابقة.
+
+### Day 63 Part 2 — Terraform
+- يظهر كوحدة منفصلة في فهرس الدورة المساعد، لكن لم تثبت فصوله الزمنية في هذه المراجعة بعد.
+- المفاهيم المؤكدة من موضوع الوحدة: Infrastructure as Code، Terraform Core، HCL configuration، Providers، State File، workflow: write → plan → apply.
+- التحليل المطلوب: تمييز Infrastructure Provisioning عن Configuration Management؛ Terraform يعلن الموارد المطلوبة ثم ينشئها/يعدلها عبر Providers، بينما أدوات مثل Ansible تركز أكثر على تهيئة الأنظمة والأجهزة القائمة.
+- لا نضع فصولاً زمنية في التطبيق قبل استخراجها من النسخة الفعلية.
+
+### Day 59 Part 2 — AI & Machine Learning
+- الوحدة موجودة في تسلسل الدورة، وموضوعاتها تشمل AI/ML في الشبكات، Supervised Learning وUnsupervised Learning وReinforcement Learning وDeep Learning.
+- لم تُثبت فصول الفيديو الزمنية في هذه المراجعة؛ نحتاج مطابقة مباشرة للنسخة العامة قبل إضافة الفصول.
+- معيار التحليل: التفريق بين أنواع التعلم الثلاثة مع مثال شبكي ملائم لكل واحد، وعدم الإيحاء بأن AI يستبدل مهندس الشبكات أو أن كل تطبيقات AI تتعلم بالطريقة نفسها.
+
+### Day 1 Extra — Anki Flashcards
+- YouTube: https://www.youtube.com/watch?v=6Atw8oMtVTA
+- الفصول المنشورة في وصف الفيديو:
+  - 00:00 Introduction
+  - 01:20 Download Anki
+  - 02:30 Creating a Deck
+  - 03:33 Downloading Flashcards for the Course
+  - 05:40 Import Flashcards into Anki
+  - 06:02 Increase Daily New Cards & Reviews
+  - 06:58 Make Sub-Decks
+  - 07:47 Review Cards
+  - 11:01 Summary
+  - 13:04 Thank you to supporters
+- التحليل:
+  - هذا ليس درس شبكات، بل تعليم لطريقة استخدام أداة التكرار المتباعد المصاحبة للدورة.
+  - في الأكاديمية نعرض وظيفة البطاقات وآلية مراجعتها، لكن لا نجعل إعدادات Anki عبئاً إلزامياً إذا كان المتعلم يستخدم مراجعة مدمجة داخل الأكاديمية.
+  - معيار الإتقان: أن يعرف الطالب كيف يراجع بطاقاته دورياً ويعيد البطاقة التي لم يتقنها.
+
+## 10. Mega Lab — Complete Network Configuration
+- YouTube: https://www.youtube.com/watch?v=2p7-MluKAgE
+- المدة: 159 دقيقة تقريباً (2h 39m).
+- الفصول:
+  - 00:00 Lab overview and initial device setup
+  - 17:54 VLANs, trunks, EtherChannel and VTP
+  - 42:35 IP addressing and Layer 3 EtherChannel
+  - 57:15 HSRP on the distribution switches
+  - 65:52 Rapid PVST+, PortFast and BPDU Guard
+  - 74:41 OSPF and static default routes
+  - 89:02 DHCP, DNS, NTP, SNMP, Syslog, FTP and SSH
+  - 118:51 NAT, PAT failover and LLDP
+  - 128:23 Extended ACL, Port Security, DHCP Snooping and DAI
+  - 141:51 IPv6 and wireless LAN configuration
+- التحليل:
+  - ليس هذا فيديو مراجعة نظرياً، بل تكامل لإعداد شبكة مؤسسية مصغرة تشمل عدة تقنيات تم تعلمها على امتداد المنهج.
+  - يجب إعداد خريطة اعتماد prerequisites تربط كل مرحلة من Mega Lab بالدروس السابقة، ثم فصل التكوين إلى checkpoints: Layer 2، Layer 3، redundancy، routing، network services، NAT/security، IPv6/wireless.
+  - هناك تسعة أنشطة Lab فرعية بحسب فهرس Companion؛ يجب استخراج أسماءها ومواضعها وتوثيقها كبطاقات فرعية منفصلة قبل اعتماد Mega Lab مكتملاً.
+  - معيار الإتقان: يستطيع المتعلم إعادة بناء منطق الشبكة وتشخيص الخلل من المخرجات، لا مجرد نسخ الإعدادات.
+
+## 11. تحديث الفجوات
+
+تمت إضافة توثيق لفصول Day 38 DNS Lab وDay 44 Static NAT Lab وDay 53 GRE Lab، كما أضيفت وحدات STP Toolkit وContainers وVRF وREST API Authentication وAnsible/Puppet/Chef وAnki وMega Lab.
+
+ما زال يحتاج إغلاقاً:
+- Day 4 Basic Device Security Lab.
+- Day 11 Lab 1 — Configuring Static Routes.
+- Day 17 VLANs Part 2 Lab.
+- Day 24 Floating Static Routes Lab.
+- Day 29 Configuring HSRP Lab.
+- Day 21 Part 2/Day 59 Part 2/Day 63 Part 2: مراجعة فصول الفيديوهات نفسها (بعضها موثق كموضوع لا كتوقيت).
+- Mega Lab: أسماء وتسلسل الأنشطة التسعة الفرعية.
+- مراجعة كل فيديو من الـ126 تحليلياً فصلًا بفصل؛ وجود الفصل والتوقيت ليس بديلاً عن تحليل المثال الفعلي.

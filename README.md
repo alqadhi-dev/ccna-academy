@@ -29,3 +29,4 @@ npm run dev
 - [تحليل معمق Day 11 — Troubleshooting Static Routes](docs/DEEP_DIVE_DAY11_STATIC_ROUTE_TROUBLESHOOTING_AR.md)
 - [تحليل تطبيقي Day 16–18 — مختبرات VLANs](docs/DEEP_DIVE_DAYS16_18_VLAN_LABS_AR.md)
 - [تحليل تطبيقي Day 19 — مختبر DTP وVTP](docs/DEEP_DIVE_DAY19_DTP_VTP_LAB_AR.md)
+- [تحليل تطبيقي Day 20–22 — مختبرات STP وRSTP](docs/DEEP_DIVE_DAYS20_22_STP_RSTP_LABS_AR.md)

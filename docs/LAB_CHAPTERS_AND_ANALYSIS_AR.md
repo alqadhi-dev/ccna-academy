@@ -321,7 +321,7 @@
 - **التحليل:** على SW1 تُطبق الحماية على منافذ الحواسيب مع MAC واحد وShutdown violation mode وaging. وعلى SW2 يكون الحد الأعلى أكبر لأن uplink قد يرى عناوين أجهزة متعددة إضافة إلى عنوان الجهاز المقابل. نقطة مهمة: Port Security لا يُفعّل على dynamic auto؛ يجب تحديد Access أو Trunk صراحة. يجب تفسير مخرجات show port-security interface والفرق بين Restrict وShutdown.
 
 ### Day 50 — DHCP Snooping Lab
-الفيديو: https://www.youtube.com/watch?v=YMOM_e545H4
+الفيديو: https://www.youtube.com/watch?v=YMom_e545H4
 - 00:00 إعداد R1 كخادم DHCP
 - 01:41 تفعيل DHCP Snooping على SW1 وSW2
 - 03:02 تشخيص مشكلة Option 82
@@ -441,7 +441,7 @@
 - Day 47 Lab: https://www.youtube.com/watch?v=63tD4t8189k
 - Day 48 Lab: https://www.youtube.com/watch?v=EBs47-0ZD-A
 - Day 49 Lab: https://www.youtube.com/watch?v=zZwhrxKeGj8
-- Day 50 Lab: https://www.youtube.com/watch?v=YMOM_e545H4
+- Day 50 Lab: https://www.youtube.com/watch?v=YMom_e545H4
 - Day 51 Lab: https://www.youtube.com/watch?v=oLF2mbmYMAk
 - Day 52 Lab: https://www.youtube.com/watch?v=BgIEhyoETgU
 - Day 54 Lab: https://www.youtube.com/watch?v=swqADfQk2jM

@@ -681,3 +681,91 @@
 - Day 21 Part 2/Day 59 Part 2/Day 63 Part 2: مراجعة فصول الفيديوهات نفسها (بعضها موثق كموضوع لا كتوقيت).
 - Mega Lab: أسماء وتسلسل الأنشطة التسعة الفرعية.
 - مراجعة كل فيديو من الـ126 تحليلياً فصلًا بفصل؛ وجود الفصل والتوقيت ليس بديلاً عن تحليل المثال الفعلي.
+
+
+---
+
+## 12. استكمال فصول المختبرات الناقصة — المطابقة مع فيديوهات Jeremy المنشورة
+
+### Day 4 — Basic Device Security
+- **الفيديو الأصلي:** https://www.youtube.com/watch?v=SDocmq1c05s
+- **المدة المنشورة:** نحو 10 دقائق.
+- **الفصول كما تظهر في وصف فيديو Jeremy:**
+  - 00:00 Introduction
+  - 00:22 Lab start
+  - 01:08 Step 1
+  - 03:48 Step 2
+  - 04:25 Step 3
+  - 05:13 Step 4
+  - 06:06 Step 5
+  - 06:28 Step 6
+  - 07:49 Step 7
+  - 08:14 Step 8
+  - 08:50 Step 9
+  - 09:12 Step 10
+- **تحليل المثال:** وصف Jeremy يؤكد أن المختبر يطبق Basic Device Security باستخدام Cisco IOS CLI، مع enable password وenable secret. ينبغي أن يشرح المرجع الفرق بين كلمة مرور privileged EXEC، وأفضلية enable secret، ثم توثيق كل خطوة بحسب مخرجات الفيديو الفعلية.
+- **ما يحتاج مطابقة أدق:** أوصاف الخطوات 1–10 لا تذكر عنوان كل خطوة. لا نخترع لها أسماء مثل hostname أو line password دون مراجعة المقطع.
+
+### Day 11 Lab 1 — Configuring Static Routes
+- **الفيديو الأصلي:** https://www.youtube.com/watch?v=XHxOtIav2k8
+- **الفصول كما تظهر في وصف فيديو Jeremy:**
+  - 00:00 Introduction
+  - 01:05 Step 1
+  - 06:40 Step 2
+- **تحليل المثال:** يذكر Jeremy صراحة أن المختبر يهيئ Static Routing على Cisco Routers. هذا مختبر تنفيذ بعد محاضرة Day 11 Part 2؛ ويجب تحليل جدول التوجيه الأولي، وتحديد next hop أو exit interface، ثم فحص الاتصال بين الشبكات.
+- **ما يحتاج مطابقة أدق:** وصف YouTube لا يسمي تفاصيل Step 1 وStep 2؛ لذلك تبقى هذه الفصول بعناوينها العامة إلى أن تُراجع شاشة CLI والطوبولوجيا.
+
+### Day 17 Lab — VLANs (Part 2)
+- **الفيديو الأصلي:** https://www.youtube.com/watch?v=iRkFE_lpYgc
+- **المدة:** 23:23 بحسب فهرس TeraCourses.
+- **الفصول كما تظهر في وصف فيديو Jeremy:**
+  - 00:00 Introduction
+  - 01:56 Step 1
+  - 03:29 Step 2
+  - 07:31 Step 3
+  - 10:28 Step 4
+  - 12:48 Boson NetSim
+- **المحتوى المؤكد من وصف Jeremy:** تكوين Access Ports وTrunk Ports على Cisco Switch، ثم تكوين Inter-VLAN Routing باستخدام Router-on-a-Stick (ROAS).
+- **تحليل المثال:** هذا هو المختبر الذي يحول محاضرة Day17 إلى تصميم عملي متعدد المبدلات/الشبكات. يجب أن يبين المرجع إعداد منافذ Access، وإعداد trunk، والسماح بمرور VLANs، ثم subinterfaces على Router مع 802.1Q tagging وعناوين بوابات الشبكات.
+- **أخطاء يجب فحصها داخل الفيديو:** عدم تطابق Native VLAN، عدم السماح بـ VLAN على trunk، عدم وجود VLAN على Switch، أو خطأ في encapsulation dot1Q أو عنوان Subinterface.
+- **التحقق:** show vlan brief، show interfaces trunk، show interfaces switchport، show ip interface brief، ثم اختبار الاتصال بين VLANs. لا نفترض أن جميع هذه الأوامر تظهر حرفياً في الفيديو؛ هي قائمة تحقق تعليمية للأكاديمية.
+
+### Day 24 Lab — Floating Static Routes
+- **الفيديو الأصلي:** https://www.youtube.com/watch?v=KuKC0G3LZc8
+- **المدة:** 23:20–23:23 في فهارس خارجية؛ يجب مطابقة مدة YouTube عند إدخاله في منصة الأكاديمية.
+- **الفصول كما تظهر في وصف/فهرس الفيديو الثانوي:**
+  - 00:00 Introduction
+  - 02:21 Step 1
+  - 07:03 Step 2
+  - 09:33 Step 3
+  - 12:45 Boson NetSim
+- **تحليل المثال:** لدى Enterprise A شبكتان LAN؛ R1 وR2 متصلان مباشرة عبر Fiber، ولكل منهما اتصالان إلى مزودي خدمة. الهدف جعل Floating Static Routes مسارات احتياطية تسمح بالوصول من R1 إلى R2 عبر ISP A إذا فشل المسار المباشر.
+- **المفاهيم التي يثبتها المثال:** فحص RIB أولاً، تحديد المسار الأساسي، اختيار Administrative Distance أعلى للمسار الاحتياطي، ثم اختبار فشل الرابط وملاحظة انتقال المسار إلى البديل.
+- **تنبيه مهم:** وصف المختبر يتحدث عن static routes احتياطية لمسارات تعلمتها بروتوكولات ديناميكية، ويحتوي السيناريو أيضاً على default route. ينبغي عدم اختزال المثال إلى “اكتب AD أعلى” فقط؛ المطلوب تفسير أي route يتنافس مع أي route وكيف يتغير RIB عند الفشل.
+- **مصدر التوقيت:** فهرس TeraCourses/Filmot (ثانوي)، وليس وصف YouTube المعروض في نتائج هذا التدقيق. يبقى مستوى الثقة أقل من الفصول المستخرجة مباشرة من وصف YouTube.
+
+### Day 29 Lab — Configuring HSRP
+- **الفيديو الأصلي:** https://www.youtube.com/watch?v=uho5Z2nFhb8
+- **المدة:** 22:01–22:05 بحسب فهرس TeraCourses.
+- **الفصول كما تظهر في وصف فيديو Jeremy:**
+  - 00:00 Introduction
+  - 01:05 Step 1
+  - 02:47 Step 2
+  - 06:06 Step 3
+  - 07:41 Step 4
+  - 08:56 Step 5
+  - 10:01 Boson NetSim
+- **تحليل المثال:** يبدأ بمضيفين يتحققان من الوصول إلى خادم خارجي 8.8.8.8 ويقرآن Default Gateway عبر ipconfig، ثم يفحص traceroute المسار الأول. بعد ذلك يطبق المختبر HSRP ويختبر سلوك Active/Standby والبوابة الافتراضية الافتراضية المشتركة.
+- **الهدف التعليمي:** إثبات أن المضيف يعتمد على Virtual IP كـ Default Gateway، ثم إظهار أن الراوتر الاحتياطي يمكنه تولي الخدمة عند تعطل الراوتر النشط.
+- **ملاحظة CCNA:** محاضرة جيريمي تذكر أن هدف الامتحان يطلب وصف الغرض من FHRP، وليس بالضرورة حفظ إعدادات HSRP؛ لذلك يظل المختبر تدريب فهم وتطبيق، مع عدم تحويل تفاصيل أوامره إلى قائمة حفظ غير لازمة.
+
+## 13. تحديث حالة الفجوات
+
+أغلقت فصول/روابط المختبرات التالية:
+- Day 4 Basic Device Security — فصول موثقة من وصف YouTube.
+- Day 11 Lab 1 Configuring Static Routes — فصول موثقة من وصف YouTube.
+- Day 17 VLANs Part 2 — فصول موثقة من وصف YouTube.
+- Day 24 Floating Static Routes — توقيت من مصدر ثانوي، يحتاج مطابقة YouTube النهائية.
+- Day 29 Configuring HSRP — فصول موثقة من وصف YouTube.
+
+المتبقي الأساسي من قائمة المختبرات السابقة: تفصيل Mega Lab إلى الأنشطة التسعة المضمنة، والتأكد من أن جميع المختبرات الإضافية والأجزاء المتعددة ضمن Playlist لها سجل مستقل لا يختفي ضمن يوم واحد.

@@ -21,3 +21,4 @@ npm run dev
 - [تحليل المفاهيم والأمثلة — الدفعة الأولى Day 1–15](docs/VIDEO_CONCEPT_ANALYSIS_BATCH_01_AR.md)
 - [تحليل المفاهيم والأمثلة — الدفعة الثانية Day 16–35](docs/VIDEO_CONCEPT_ANALYSIS_BATCH_02_AR.md)
 - [تحليل المفاهيم والأمثلة — الدفعة الثالثة Day 36–63](docs/VIDEO_CONCEPT_ANALYSIS_BATCH_03_AR.md)
+- [تدقيق Mega Lab والمواد الإضافية v1.1 بالتوقيت والتحليل](docs/MEGA_LAB_AND_EXTRAS_AUDIT_AR.md)

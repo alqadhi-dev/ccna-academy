@@ -26,3 +26,4 @@ npm run dev
 - [تحليل معمق Day 49 — Port Security](docs/DEEP_DIVE_DAY49_PORT_SECURITY_AR.md)
 - [تحليل معمق Day 50–51 — DHCP Snooping وDAI](docs/DEEP_DIVE_DAYS50_51_DHCP_SNOOPING_DAI_AR.md)
 - [تحليل تطبيقي Day 23 وDay 28 — EtherChannel وOSPF Labs](docs/DEEP_DIVE_DAYS23_28_ETHERCHANNEL_OSPF_LABS_AR.md)
+- [تحليل معمق Day 11 — Troubleshooting Static Routes](docs/DEEP_DIVE_DAY11_STATIC_ROUTE_TROUBLESHOOTING_AR.md)

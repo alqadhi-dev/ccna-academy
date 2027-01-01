@@ -62,7 +62,7 @@
 | 43 | 47 | QoS | 13:52 | 147 | [63tD4t8189k](https://www.youtube.com/watch?v=63tD4t8189k) | secondary |
 | 44 | 48 | Kali Linux Demo | 9:16 | 150 | [EBs47-0ZD-A](https://www.youtube.com/watch?v=EBs47-0ZD-A) | secondary |
 | 45 | 49 | Port Security | 8:20 | 153 | [zZwhrxKeGj8](https://www.youtube.com/watch?v=zZwhrxKeGj8) | secondary |
-| 46 | 50 | DHCP Snooping | 4:58 | 156 | [YMOM_e545H4](https://www.youtube.com/watch?v=YMOM_e545H4) | secondary |
+| 46 | 50 | DHCP Snooping | 4:58 | 156 | [YMom_e545H4](https://www.youtube.com/watch?v=YMom_e545H4) | secondary |
 | 47 | 51 | Dynamic ARP Inspection | 7:36 | 159 | [oLF2mbmYMAk](https://www.youtube.com/watch?v=oLF2mbmYMAk) | secondary |
 | 48 | 52 | STP & FHRP Synchronization | 8:08 | 162 | [BgIEhyoETgU](https://www.youtube.com/watch?v=BgIEhyoETgU) | secondary |
 | 49 | 53 | GRE Tunnels | 9:48 | 165 | [_MMuU5viinM](https://www.youtube.com/watch?v=_MMuU5viinM) | secondary |
